@@ -1,0 +1,8 @@
+{
+  "LiteBuildConfig": {
+    "contents": [
+      "src/ml_laboratory/notebooks"
+    ],
+    "output_dir": "_output"
+  }
+}
