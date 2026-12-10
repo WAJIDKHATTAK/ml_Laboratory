@@ -33,9 +33,9 @@ jobs:
         run: |
           python -m pip install \
             jupyterlite-core \
-            jupyterlite-pyodide-kernel
+            jupyterlite-pyodide-kernel \
             jupyter-server \
-              jupyterlab-server
+            jupyterlab-server
 
       - name: Build JupyterLite
         run: |
