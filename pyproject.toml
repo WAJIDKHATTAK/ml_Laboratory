@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "WAJID MUJIB", email = "wkhattak44@gmail.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.12"
 dependencies = [
     "jupyterlab>=4.6.7",
     "matplotlib>=3.11.2",
@@ -22,3 +22,10 @@ ml-laboratory = "ml_laboratory:main"
 [build-system]
 requires = ["uv_build>=0.12.23,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyter-server>=2.21.1",
+    "jupyterlite-core>=0.8.8",
+    "jupyterlite-pyodide-kernel>=0.8.8",
+]
